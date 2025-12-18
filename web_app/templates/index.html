@@ -1,0 +1,24 @@
+<!-- تبويب الرؤية الحاسوبية -->
+<div id="vision" class="tab-pane">
+    <div class="vision-container">
+        <h3><i class="fas fa-eye"></i> التعرف على الأشياء في الصور</h3>
+        <p style="color: #666; margin-bottom: 20px;">اختر صورة للتعرف على الأشياء فيها</p>
+        
+        <div class="demo-note">
+            <i class="fas fa-info-circle"></i>
+            <strong>ملاحظة:</strong> النظام سيتعرف تلقائياً على الأشياء في الصورة مثل: أشخاص، حيوانات، سيارات، أثاث، الخ
+        </div>
+        
+        <div class="upload-area" id="uploadArea" onclick="document.getElementById('imageUpload').click()">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>انقر هنا لاختيار صورة أو اسحب وأفلت الصورة هنا</p>
+            <small style="color: #666;">يدعم: JPG, PNG, JPEG - يحلل: أشخاص، حيوانات، سيارات، أثاث...</small>
+        </div>
+        
+        <input type="file" id="imageUpload" accept="image/*" hidden onchange="handleImageUpload(this.files[0])">
+        
+        <div id="visionResults" class="vision-results">
+            <!-- ستظهر النتائج هنا -->
+        </div>
+    </div>
+</div>
